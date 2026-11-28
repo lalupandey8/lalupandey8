@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Lalu Pandey 👋
 
-<!--
-**lalupandey8/lalupandey8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer/learner building hands-on projects and improving my coding workflow.
 
-Here are some ideas to get you started:
+#### Currently Working On
+- Building small-to-medium projects to practice real-world problem solving
+- Learning version control, clean code structure, and documentation with GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools & Interests
+- **Languages:** Java, Python, C, HTML
+- **Tools:** Git, GitHub, VS Code
+
+#### Profile Links
+- [Visit my GitHub Profile](https://github.com/lalupandey8)
